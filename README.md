@@ -38,7 +38,7 @@ Total: **150,576** lines of code across **725** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 923 · **Forks**: 32 · **Open issues**: 111 · **Contributors**: 8
+- **Stars**: 925 · **Forks**: 32 · **Open issues**: 111 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **150,576** lines of code across **725** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 21 | 0 | 8 | 5 | 26 |
-| last60d | 2026-09-30 | 3 | 52 | 0 | 26 | 8 | 93 |
-| 90d | 2026-08-31 | 3 | 77 | 0 | 31 | 8 | 189 |
-| last180d | 2026-06-02 | 10 | 175 | 0 | 69 | 9 | 324 |
-| 360d | 2025-12-04 | 20 | 282 | 0 | 101 | 10 | 768 |
-| last720d | 2024-12-09 | 20 | 282 | 0 | 101 | 10 | 776 |
+| 30d | 2026-10-31 | 1 | 19 | 0 | 8 | 5 | 15 |
+| last60d | 2026-10-01 | 3 | 51 | 0 | 25 | 8 | 82 |
+| 90d | 2026-09-01 | 3 | 77 | 0 | 31 | 8 | 189 |
+| last180d | 2026-06-03 | 10 | 174 | 0 | 68 | 9 | 305 |
+| 360d | 2025-12-05 | 20 | 282 | 0 | 101 | 10 | 768 |
+| last720d | 2024-12-10 | 20 | 282 | 0 | 101 | 10 | 776 |
 
 ## Release assets
 
@@ -66,6 +66,14 @@ Total: **150,576** lines of code across **725** files in the top 5 languages.
 | [elio_amd64.deb](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio_amd64.deb) | 6.0 MiB | `runtime/deb/amd64` |
 | [elio_arm64.deb](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio_arm64.deb) | 5.4 MiB | `runtime/deb/arm64` |
 
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/elio). **5** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.15.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for elio lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `elio` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -75,4 +83,4 @@ Install metadata for elio lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:44:50Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:22:10Z._
