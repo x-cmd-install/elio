@@ -14,11 +14,11 @@ x install elio
 
 ## Code insight
 
-Total: **150,576** lines of code across **725** files in the top 5 languages.
+Total: **150,578** lines of code across **725** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 144,611 | 1,336 | 14,934 | 707 |
+| Rust | 144,613 | 1,336 | 14,934 | 707 |
 | Toml | 5,694 | 230 | 1,516 | 14 |
 | RPMSpecfile | 128 | 0 | 29 | 1 |
 | Nix | 107 | 13 | 10 | 2 |
@@ -33,27 +33,27 @@ Total: **150,576** lines of code across **725** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.15.0` (2026-11-02)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-12-01
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 925 · **Forks**: 32 · **Open issues**: 111 · **Contributors**: 8
+- **Stars**: 928 · **Forks**: 32 · **Open issues**: 111 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 282 · **Open PRs**: 0 · **Closed issues**: 101 · **Open issues**: 10 · **Commits**: 776
+- **Releases**: 20 · **Merged PRs**: 283 · **Open PRs**: 0 · **Closed issues**: 101 · **Open issues**: 10 · **Commits**: 777
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 19 | 0 | 8 | 5 | 15 |
-| last60d | 2026-10-01 | 3 | 51 | 0 | 25 | 8 | 82 |
-| 90d | 2026-09-01 | 3 | 77 | 0 | 31 | 8 | 189 |
-| last180d | 2026-06-03 | 10 | 174 | 0 | 68 | 9 | 305 |
-| 360d | 2025-12-05 | 20 | 282 | 0 | 101 | 10 | 768 |
-| last720d | 2024-12-10 | 20 | 282 | 0 | 101 | 10 | 776 |
+| 30d | 2026-11-01 | 1 | 19 | 0 | 7 | 5 | 16 |
+| last60d | 2026-10-02 | 3 | 50 | 0 | 25 | 8 | 83 |
+| 90d | 2026-09-02 | 3 | 78 | 0 | 31 | 8 | 190 |
+| last180d | 2026-06-04 | 10 | 172 | 0 | 68 | 9 | 306 |
+| 360d | 2025-12-06 | 20 | 283 | 0 | 101 | 10 | 769 |
+| last720d | 2024-12-11 | 20 | 283 | 0 | 101 | 10 | 777 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for elio lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:22:10Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:26:15Z._
