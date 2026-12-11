@@ -14,12 +14,12 @@ x install elio
 
 ## Code insight
 
-Total: **152,284** lines of code across **727** files in the top 5 languages.
+Total: **152,793** lines of code across **727** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 146,318 | 1,350 | 15,070 | 709 |
-| Toml | 5,695 | 246 | 1,519 | 14 |
+| Rust | 146,825 | 1,368 | 15,100 | 709 |
+| Toml | 5,697 | 246 | 1,520 | 14 |
 | RPMSpecfile | 128 | 0 | 29 | 1 |
 | Nix | 107 | 13 | 10 | 2 |
 | Makefile | 36 | 0 | 2 | 1 |
@@ -33,27 +33,27 @@ Total: **152,284** lines of code across **727** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.15.0` (2026-11-02)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 935 · **Forks**: 34 · **Open issues**: 116 · **Contributors**: 8
+- **Stars**: 937 · **Forks**: 34 · **Open issues**: 116 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 289 · **Open PRs**: 0 · **Closed issues**: 103 · **Open issues**: 13 · **Commits**: 784
+- **Releases**: 20 · **Merged PRs**: 291 · **Open PRs**: 0 · **Closed issues**: 106 · **Open issues**: 10 · **Commits**: 786
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 16 | 0 | 6 | 7 | 13 |
-| last60d | 2026-10-11 | 2 | 45 | 0 | 22 | 10 | 67 |
-| 90d | 2026-09-11 | 3 | 84 | 0 | 33 | 11 | 137 |
-| last180d | 2026-06-13 | 9 | 157 | 0 | 60 | 12 | 297 |
-| 360d | 2025-12-15 | 20 | 289 | 0 | 103 | 13 | 776 |
-| last720d | 2024-12-20 | 20 | 289 | 0 | 103 | 13 | 784 |
+| 30d | 2026-11-11 | 0 | 15 | 0 | 9 | 4 | 15 |
+| last60d | 2026-10-12 | 2 | 45 | 0 | 23 | 7 | 69 |
+| 90d | 2026-09-12 | 3 | 85 | 0 | 36 | 8 | 139 |
+| last180d | 2026-06-14 | 9 | 155 | 0 | 63 | 9 | 299 |
+| 360d | 2025-12-16 | 20 | 291 | 0 | 106 | 10 | 778 |
+| last720d | 2024-12-21 | 20 | 291 | 0 | 106 | 10 | 786 |
 
 ## Release assets
 
@@ -66,6 +66,14 @@ Total: **152,284** lines of code across **727** files in the top 5 languages.
 | [elio_amd64.deb](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio_amd64.deb) | 6.0 MiB | `runtime/deb/amd64` |
 | [elio_arm64.deb](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio_arm64.deb) | 5.4 MiB | `runtime/deb/arm64` |
 
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/elio). **5** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.15.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for elio lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `elio` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -75,4 +83,4 @@ Install metadata for elio lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:18:27Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:43:46Z._
