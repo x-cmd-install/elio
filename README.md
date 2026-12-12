@@ -14,13 +14,13 @@ x install elio
 
 ## Code insight
 
-Total: **152,793** lines of code across **727** files in the top 5 languages.
+Total: **152,953** lines of code across **727** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 146,825 | 1,368 | 15,100 | 709 |
+| Rust | 146,980 | 1,369 | 15,117 | 709 |
 | Toml | 5,697 | 246 | 1,520 | 14 |
-| RPMSpecfile | 128 | 0 | 29 | 1 |
+| RPMSpecfile | 133 | 0 | 30 | 1 |
 | Nix | 107 | 13 | 10 | 2 |
 | Makefile | 36 | 0 | 2 | 1 |
 
@@ -32,47 +32,47 @@ Total: **152,793** lines of code across **727** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.15.0` (2026-11-02)
-- **Last commit**: 2026-12-11
+- **Latest**: `v1.16.0` (2026-12-12)
+- **Last commit**: 2026-12-12
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 937 · **Forks**: 34 · **Open issues**: 116 · **Contributors**: 8
+- **Stars**: 937 · **Forks**: 33 · **Open issues**: 118 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 291 · **Open PRs**: 0 · **Closed issues**: 106 · **Open issues**: 10 · **Commits**: 786
+- **Releases**: 21 · **Merged PRs**: 293 · **Open PRs**: 0 · **Closed issues**: 107 · **Open issues**: 11 · **Commits**: 789
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 15 | 0 | 9 | 4 | 15 |
-| last60d | 2026-10-12 | 2 | 45 | 0 | 23 | 7 | 69 |
-| 90d | 2026-09-12 | 3 | 85 | 0 | 36 | 8 | 139 |
-| last180d | 2026-06-14 | 9 | 155 | 0 | 63 | 9 | 299 |
-| 360d | 2025-12-16 | 20 | 291 | 0 | 106 | 10 | 778 |
-| last720d | 2024-12-21 | 20 | 291 | 0 | 106 | 10 | 786 |
+| 30d | 2026-11-12 | 1 | 16 | 0 | 10 | 5 | 18 |
+| last60d | 2026-10-13 | 3 | 43 | 0 | 23 | 7 | 72 |
+| 90d | 2026-09-13 | 4 | 79 | 0 | 37 | 9 | 142 |
+| last180d | 2026-06-15 | 10 | 157 | 0 | 64 | 10 | 302 |
+| 360d | 2025-12-17 | 21 | 293 | 0 | 107 | 11 | 781 |
+| last720d | 2024-12-22 | 21 | 293 | 0 | 107 | 11 | 789 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [elio-1.15.0-aarch64-apple-darwin.tar.gz](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio-1.15.0-aarch64-apple-darwin.tar.gz) | 5.8 MiB | `native/darwin/arm64` |
-| [elio-1.15.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio-1.15.0-aarch64-unknown-linux-gnu.tar.gz) | 7.5 MiB | `native/linux/arm64/glibc` |
-| [elio-1.15.0-x86_64-pc-windows-msvc.zip](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio-1.15.0-x86_64-pc-windows-msvc.zip) | 6.5 MiB | `native/win/x64` |
-| [elio-1.15.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio-1.15.0-x86_64-unknown-linux-gnu.tar.gz) | 7.9 MiB | `native/linux/x64/glibc` |
-| [elio_amd64.deb](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio_amd64.deb) | 6.0 MiB | `runtime/deb/amd64` |
-| [elio_arm64.deb](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio_arm64.deb) | 5.4 MiB | `runtime/deb/arm64` |
+| [elio-1.16.0-aarch64-apple-darwin.tar.gz](https://github.com/elio-fm/elio/releases/download/v1.16.0/elio-1.16.0-aarch64-apple-darwin.tar.gz) | 6.4 MiB | `native/darwin/arm64` |
+| [elio-1.16.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/elio-fm/elio/releases/download/v1.16.0/elio-1.16.0-aarch64-unknown-linux-gnu.tar.gz) | 8.2 MiB | `native/linux/arm64/glibc` |
+| [elio-1.16.0-x86_64-pc-windows-msvc.zip](https://github.com/elio-fm/elio/releases/download/v1.16.0/elio-1.16.0-x86_64-pc-windows-msvc.zip) | 7.1 MiB | `native/win/x64` |
+| [elio-1.16.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/elio-fm/elio/releases/download/v1.16.0/elio-1.16.0-x86_64-unknown-linux-gnu.tar.gz) | 8.7 MiB | `native/linux/x64/glibc` |
+| [elio_amd64.deb](https://github.com/elio-fm/elio/releases/download/v1.16.0/elio_amd64.deb) | 6.6 MiB | `runtime/deb/amd64` |
+| [elio_arm64.deb](https://github.com/elio-fm/elio/releases/download/v1.16.0/elio_arm64.deb) | 5.9 MiB | `runtime/deb/arm64` |
 
 ## Distribution status
 
-Reported by **7** distros on [repology.org](https://repology.org/project/elio). **5** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+Reported by **7** distros on [repology.org](https://repology.org/project/elio). **3** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `1.15.0` | ✅ latest |
+| Homebrew | `1.16.0` | ✅ latest |
 
 ## Improve this data
 
@@ -83,4 +83,4 @@ Install metadata for elio lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:43:46Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:59:59Z._

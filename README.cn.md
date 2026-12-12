@@ -14,13 +14,13 @@ x install elio
 
 ## 代码洞察
 
-合计: **152,793** 行代码（覆盖前 5 种语言、共 **727** 个文件）。
+合计: **152,953** 行代码（覆盖前 5 种语言、共 **727** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 146,825 | 1,368 | 15,100 | 709 |
+| Rust | 146,980 | 1,369 | 15,117 | 709 |
 | Toml | 5,697 | 246 | 1,520 | 14 |
-| RPMSpecfile | 128 | 0 | 29 | 1 |
+| RPMSpecfile | 133 | 0 | 30 | 1 |
 | Nix | 107 | 13 | 10 | 2 |
 | Makefile | 36 | 0 | 2 | 1 |
 
@@ -32,47 +32,47 @@ x install elio
 
 ## 发布
 
-- **最新版本**: `v1.15.0` (2026-11-02)
-- **最近提交**: 2026-12-11
+- **最新版本**: `v1.16.0` (2026-12-12)
+- **最近提交**: 2026-12-12
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 937 · **Fork**: 34 · **开放 issue**: 116 · **贡献者**: 8
+- **Star**: 937 · **Fork**: 33 · **开放 issue**: 118 · **贡献者**: 8
 
 ## 累计统计
 
-- **发布数**: 20 · **已合并 PR**: 291 · **开放 PR**: 0 · **已关闭 issue**: 106 · **开放 issue**: 10 · **提交数**: 786
+- **发布数**: 21 · **已合并 PR**: 293 · **开放 PR**: 0 · **已关闭 issue**: 107 · **开放 issue**: 11 · **提交数**: 789
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 15 | 0 | 9 | 4 | 15 |
-| last60d | 2026-10-12 | 2 | 45 | 0 | 23 | 7 | 69 |
-| 90d | 2026-09-12 | 3 | 85 | 0 | 36 | 8 | 139 |
-| last180d | 2026-06-14 | 9 | 155 | 0 | 63 | 9 | 299 |
-| 360d | 2025-12-16 | 20 | 291 | 0 | 106 | 10 | 778 |
-| last720d | 2024-12-21 | 20 | 291 | 0 | 106 | 10 | 786 |
+| 30d | 2026-11-12 | 1 | 16 | 0 | 10 | 5 | 18 |
+| last60d | 2026-10-13 | 3 | 43 | 0 | 23 | 7 | 72 |
+| 90d | 2026-09-13 | 4 | 79 | 0 | 37 | 9 | 142 |
+| last180d | 2026-06-15 | 10 | 157 | 0 | 64 | 10 | 302 |
+| 360d | 2025-12-17 | 21 | 293 | 0 | 107 | 11 | 781 |
+| last720d | 2024-12-22 | 21 | 293 | 0 | 107 | 11 | 789 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [elio-1.15.0-aarch64-apple-darwin.tar.gz](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio-1.15.0-aarch64-apple-darwin.tar.gz) | 5.8 MiB | `native/darwin/arm64` |
-| [elio-1.15.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio-1.15.0-aarch64-unknown-linux-gnu.tar.gz) | 7.5 MiB | `native/linux/arm64/glibc` |
-| [elio-1.15.0-x86_64-pc-windows-msvc.zip](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio-1.15.0-x86_64-pc-windows-msvc.zip) | 6.5 MiB | `native/win/x64` |
-| [elio-1.15.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio-1.15.0-x86_64-unknown-linux-gnu.tar.gz) | 7.9 MiB | `native/linux/x64/glibc` |
-| [elio_amd64.deb](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio_amd64.deb) | 6.0 MiB | `runtime/deb/amd64` |
-| [elio_arm64.deb](https://github.com/elio-fm/elio/releases/download/v1.15.0/elio_arm64.deb) | 5.4 MiB | `runtime/deb/arm64` |
+| [elio-1.16.0-aarch64-apple-darwin.tar.gz](https://github.com/elio-fm/elio/releases/download/v1.16.0/elio-1.16.0-aarch64-apple-darwin.tar.gz) | 6.4 MiB | `native/darwin/arm64` |
+| [elio-1.16.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/elio-fm/elio/releases/download/v1.16.0/elio-1.16.0-aarch64-unknown-linux-gnu.tar.gz) | 8.2 MiB | `native/linux/arm64/glibc` |
+| [elio-1.16.0-x86_64-pc-windows-msvc.zip](https://github.com/elio-fm/elio/releases/download/v1.16.0/elio-1.16.0-x86_64-pc-windows-msvc.zip) | 7.1 MiB | `native/win/x64` |
+| [elio-1.16.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/elio-fm/elio/releases/download/v1.16.0/elio-1.16.0-x86_64-unknown-linux-gnu.tar.gz) | 8.7 MiB | `native/linux/x64/glibc` |
+| [elio_amd64.deb](https://github.com/elio-fm/elio/releases/download/v1.16.0/elio_amd64.deb) | 6.6 MiB | `runtime/deb/amd64` |
+| [elio_arm64.deb](https://github.com/elio-fm/elio/releases/download/v1.16.0/elio_arm64.deb) | 5.9 MiB | `runtime/deb/arm64` |
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/elio) 上共有 **7** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/elio) 上共有 **7** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
-| Homebrew | `1.15.0` | ✅ latest |
+| Homebrew | `1.16.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -83,4 +83,4 @@ elio 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T15:43:47Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:59:59Z._
