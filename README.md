@@ -38,7 +38,7 @@ Total: **154,690** lines of code across **732** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 936 · **Forks**: 33 · **Open issues**: 123 · **Contributors**: 8
+- **Stars**: 937 · **Forks**: 33 · **Open issues**: 123 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **154,690** lines of code across **732** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 19 | 1 | 12 | 7 | 21 |
-| last60d | 2026-10-16 | 3 | 44 | 1 | 22 | 8 | 65 |
-| 90d | 2026-09-16 | 4 | 80 | 1 | 39 | 10 | 141 |
-| last180d | 2026-06-18 | 9 | 153 | 1 | 65 | 11 | 294 |
-| 360d | 2025-12-20 | 21 | 296 | 1 | 111 | 12 | 784 |
-| last720d | 2024-12-25 | 21 | 296 | 1 | 111 | 12 | 792 |
+| 30d | 2026-11-16 | 1 | 19 | 1 | 12 | 7 | 21 |
+| last60d | 2026-10-17 | 3 | 42 | 1 | 21 | 8 | 65 |
+| 90d | 2026-09-17 | 4 | 80 | 1 | 38 | 10 | 141 |
+| last180d | 2026-06-19 | 9 | 152 | 1 | 64 | 11 | 294 |
+| 360d | 2025-12-21 | 21 | 296 | 1 | 111 | 12 | 784 |
+| last720d | 2024-12-26 | 21 | 296 | 1 | 111 | 12 | 792 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for elio lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:05:10Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:41:45Z._
